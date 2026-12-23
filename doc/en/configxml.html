@@ -254,6 +254,19 @@
           </tr>
 
           <tr>
+            <td colspan="2" class="subsection"><div class="subsection">from &lt;FileOperations&gt;&lt;Extract&gt;:</div></td>
+          </tr>
+
+          <tr>
+            <td class="cmdcell"><div class="firstcolumnaleft"><a name="Quarantine">&lt;Quarantine&gt;</a></div></td>
+            <td class="hintcell">
+              In Windows and macOS, files downloaded from the Internet are marked a special security identifier as files obtained from an external source. In Windows, an alternate data stream named <tt>Zone.Identifier</tt> is used (only in the NTFS file system); in macOS, an extended attribute named <tt>com.apple.quarantine</tt> is used.<br>
+              This parameter applies only when using WCX plugins: by default, when extracting content from such an archive, the corresponding stream or attribute will be added to each copied file (<code>True</code>). Specify <code>False</code> to disable this behavior.<br>
+              (When using external archivers, see the description of their parameters.)
+            </td>
+          </tr>
+
+          <tr>
             <td colspan="2" class="subsection"><div class="subsection">from &lt;FileOperations&gt;&lt;Options&gt;:</div></td>
           </tr>
 
@@ -706,6 +719,7 @@
                 <a href="#Mode">Mode</a><br>
                 <a href="#NtfsHourTimeDelay">NtfsHourTimeDelay</a><br>
                 <a href="#Quality">Quality</a><br>
+                <a href="#Quarantine">Quarantine</a><br>
                 <a href="#RenameConfirmMouse">RenameConfirmMouse</a><br>
                 <a href="#ShowColonAfterDrive">ShowColonAfterDrive</a><br>
                 <a href="#Sounds">Sounds</a><br>

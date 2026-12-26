@@ -252,6 +252,19 @@
           </tr>
 
           <tr>
+            <td colspan="2" class="subsection"><div class="subsection">в &lt;FileOperations&gt;&lt;Extract&gt;:</div></td>
+          </tr>
+
+          <tr>
+            <td class="cmdcell"><div class="firstcolumnaleft"><a name="Quarantine">&lt;Quarantine&gt;</a></div></td>
+            <td class="hintcell">
+              В Windows и macOS файлы, загруженные из Интернета, получают специальный идентификатор безопасности как файлы, полученные из внешнего источника. В Windows используется альтернативный поток данных <tt>Zone.Identifier</tt> (только в файловой системе NTFS), в macOS используется расширенный атрибут <tt>com.apple.quarantine</tt>.<br>
+              Параметр учитывается только при использовании WCX-плагинов: по умолчанию при извлечении содержимого из подобного архива, каждому скопированному файлу будет добавлен соответствующий поток или атрибут (<code>True</code>). Укажите <code>False</code>, чтобы отключить это поведение.<br>
+              (При использовании внешних архиваторов смотрите описание их параметров.)
+            </td>
+          </tr>
+
+          <tr>
             <td colspan="2" class="subsection"><div class="subsection">в &lt;FileOperations&gt;&lt;Options&gt;:</div></td>
           </tr>
 
@@ -704,6 +717,7 @@
                 <a href="#Mode">Mode</a><br>
                 <a href="#NtfsHourTimeDelay">NtfsHourTimeDelay</a><br>
                 <a href="#Quality">Quality</a><br>
+                <a href="#Quarantine">Quarantine</a><br>
                 <a href="#RenameConfirmMouse">RenameConfirmMouse</a><br>
                 <a href="#ShowColonAfterDrive">ShowColonAfterDrive</a><br>
                 <a href="#Sounds">Sounds</a><br>

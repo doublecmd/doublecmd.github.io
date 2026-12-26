@@ -526,6 +526,25 @@ i <span class="luasbl">=</span> <span class="luanum">10</span>
             </td>
           </tr>
           <tr>
+            <td class="cmdcell"><div class="firstcolumnaleft"><a name="sysutils_runcommand">SysUtils.RunCommand</a></div></td>
+            <td class="hintcell">
+              <p class="definition">bResult, sOutput = SysUtils.RunCommand(sCommand, Param1, Param2,...,ParamX)</p>
+              <p>Will run executable file <var>sCommand</var> with command-line parameters <var>Param1</var>..<var>ParamX</var> (we can specify as many <var>Param...</var> as necessary).</p>
+              <p>The function waits for the launched process to complete and returns <code>true</code> if the process was started successfully, or <code>false</code> otherwise. If successful, the function also returns the program's output (<var>sOutput</var>). Keep in mind that only standard output (stdout) is captured.</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="cmdcell"><div class="firstcolumnaleft"><a name="sysutils_escapestr">SysUtils.EscapeStr</a></div></td>
+            <td class="hintcell">
+              <p class="definition">sResult = SysUtils.EscapeStr(String)</p>
+              <p>The result depends on the operating system:</p>
+              <ul>
+                <li>Windows: returns a string enclosed in double quotes.</li>
+                <li>Linux and other Unix-like systems: returns a string in which every space or special character (<code>"</code>, <code>'</code>, <code>(</code>, <code>)</code>, <code>:</code>, <code>&amp;</code>, <code>!</code>, <code>$</code>, <code>*</code>, <code>?</code>, <code>=</code>, <code>`</code>, <code>\</code>, <code>|</code>, <code>;</code>) is escaped with a backslash "\".</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
             <td class="cmdcell"><div class="firstcolumnaleft"><a name="sysutils_expandenv">SysUtils.ExpandEnv</a></div></td>
             <td class="hintcell">
               <p class="definition">sResult = SysUtils.ExpandEnv(String, bSpecial)</p>
@@ -1360,6 +1379,7 @@ bResult<span class="luasbl">,</span> sAnswer <span class="luasbl">=</span> <span
                 <a href="#sysutils_createsymboliclink">SysUtils.CreateSymbolicLink</a><br>
                 <a href="#sysutils_directoryexists">SysUtils.DirectoryExists</a><br>
                 <a href="#sysutils_execute">SysUtils.Execute</a><br>
+                <a href="#sysutils_escapestr">SysUtils.EscapeStr</a><br>
                 <a href="#sysutils_expandenv">SysUtils.ExpandEnv</a><br>
                 <a href="#sysutils_extractfiledir">SysUtils.ExtractFileDir</a><br>
                 <a href="#sysutils_extractfiledrive">SysUtils.ExtractFileDrive</a><br>
@@ -1382,6 +1402,7 @@ bResult<span class="luasbl">,</span> sAnswer <span class="luasbl">=</span> <span
                 <a href="#sysutils_pathdelim">SysUtils.PathDelim</a><br>
                 <a href="#sysutils_readsymboliclink">SysUtils.ReadSymbolicLink</a><br>
                 <a href="#sysutils_removedirectory">SysUtils.RemoveDirectory</a><br>
+                <a href="#sysutils_runcommand">SysUtils.RunCommand</a><br>
                 <a href="#sysutils_sleep">SysUtils.Sleep</a>
               </p>
               <br>
